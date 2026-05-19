@@ -1,0 +1,12 @@
+{
+  "name": "pokedex-assignment",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"cd backend && mvnw.cmd spring-boot:run\" \"cd frontend && npm run dev\"",
+    "dev:backend": "cd backend && mvnw.cmd spring-boot:run",
+    "dev:frontend": "cd frontend && npm run dev"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
